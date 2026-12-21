@@ -1,7 +1,7 @@
-# Chapter 1 LTSpice Homework
-## Circuit Terminology
+# Chapter 0 LTSpice Homework
+## Preparation
 
-- **Due:** Monday, Sept 14, 11:59 PM
+- **Due:** Monday, Jan 25, 11:59 PM
 - **Submission format:** PDF or Word, to BlackBoard
 
 -----------
@@ -34,4 +34,4 @@ Each variable is determined by the **position of a specific letter** of your nam
 Each problem's page has a "**:orange: Required in your homework answer**" at the end. These instruct the details of exactly what to include in your submission. 
 
 
-> *Yue Cao, Syracuse University EECS, 2026 Fall semester*
+> *Yue Cao, Syracuse University EECS, 2027 Spring semester*
