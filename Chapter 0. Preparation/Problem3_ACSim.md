@@ -14,5 +14,5 @@
 1. Provide the screenshot of plots in LTSpice, including 2 panes displayed vertically, same as the video shown. 
     - **Top:** V(out).
     - **Bottom:** I(C1).
-    - 
+
 2. On the V(out) plot, place a cursor at the −3 dB point on the  (move the cursor until reading Mag ≈ −3 dB, as demonstrated in the video). Provide a screenshot of the cursor panel clearly showing readings  (Freq: ... Mag:... Phase: ...).
