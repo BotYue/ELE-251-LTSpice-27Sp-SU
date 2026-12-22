@@ -4,7 +4,7 @@
 ---------
 
 - [ ] Watch the ADI tutorial video "LTspice Basics Part Two: Schematic Capture": https://youtu.be/SFNWHovqf8w
-- [ ] Follow the video and repeat the same work. But change the resistor to be 5kΩ, change the capacitor to be 0.02uF
+- [ ] Follow the video and repeat the same work. But change the resistor to be 5kΩ, change the capacitor to be 0.5uF
 
 -----
 
